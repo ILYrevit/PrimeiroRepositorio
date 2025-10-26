@@ -1,0 +1,22 @@
+# Hypertrophy Coach Pro (HCP) - Requirements
+#
+# Esta aplicação utiliza apenas bibliotecas padrão do Python 3.7+
+# Não são necessárias dependências externas para a versão atual (v1.0.0)
+#
+# Python Version: 3.7+
+#
+# Bibliotecas padrão utilizadas:
+# - json: Armazenamento de dados
+# - os: Operações de sistema de arquivos
+# - sys: Configurações do sistema
+# - datetime: Manipulação de datas e timestamps
+# - typing: Type hints
+# - math: Operações matemáticas
+# - random: Seleção aleatória de mensagens
+
+# Dependências futuras (planejadas para versões futuras):
+# matplotlib>=3.5.0    # Para gráficos de progresso
+# pandas>=1.4.0        # Para análise avançada de dados
+# numpy>=1.22.0        # Para cálculos científicos
+# pillow>=9.0.0        # Para análise de fotos de progresso
+# requests>=2.27.0     # Para integração com APIs externas
